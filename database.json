@@ -1,0 +1,76 @@
+{
+  "users": {
+    "7542349738": {
+      "user_id": 7542349738,
+      "registered_at": "2026-03-09T18:15:39.635874",
+      "first_name": "д",
+      "username": "caronxx",
+      "balance": 695.0,
+      "agreed": true,
+      "subscribed": true,
+      "subscription_date": "2026-03-09T18:30:42.719332",
+      "trial_used": true,
+      "trial_activated_at": "2026-03-09T18:30:46.122867"
+    },
+    "8122843073": {
+      "user_id": 8122843073,
+      "registered_at": "2026-03-09T18:28:28.279047",
+      "first_name": "живу в gotham'e",
+      "username": "stuffiny",
+      "agreed": true,
+      "subscribed": true,
+      "subscription_date": "2026-03-09T18:28:36.323792",
+      "balance": 19.0,
+      "trial_used": true,
+      "trial_activated_at": "2026-03-09T18:28:40.040014"
+    },
+    "8421704058": {
+      "user_id": 8421704058,
+      "registered_at": "2026-03-09T19:04:51.059435",
+      "first_name": "дерзновение.vk",
+      "username": "psychoIogicaIIy",
+      "agreed": true,
+      "subscribed": true,
+      "subscription_date": "2026-03-09T19:04:58.169741",
+      "balance": 29.0,
+      "trial_used": true,
+      "trial_activated_at": "2026-03-09T19:05:01.967253"
+    },
+    "8709192653": {
+      "user_id": 8709192653,
+      "registered_at": "2026-03-09T19:05:47.586753",
+      "first_name": "caronx",
+      "username": "caronx",
+      "agreed": true,
+      "subscribed": true,
+      "subscription_date": "2026-03-09T19:05:50.638640"
+    }
+  },
+  "transactions": [
+    {
+      "type": "admin_give",
+      "user_id": "7542349738",
+      "amount": 666.0,
+      "admin_id": 8122843073,
+      "timestamp": "2026-03-09T18:27:48.056070"
+    },
+    {
+      "type": "trial_bonus",
+      "user_id": "8122843073",
+      "amount": 29,
+      "timestamp": "2026-03-09T18:28:40.040014"
+    },
+    {
+      "type": "trial_bonus",
+      "user_id": "7542349738",
+      "amount": 29,
+      "timestamp": "2026-03-09T18:30:46.122867"
+    },
+    {
+      "type": "trial_bonus",
+      "user_id": "8421704058",
+      "amount": 29,
+      "timestamp": "2026-03-09T19:05:01.967253"
+    }
+  ]
+}
